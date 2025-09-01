@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🎉 Happy Birthday, Shyamu Soni! 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+      text-align: center;
+      overflow-x: hidden;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-top: 30px;
+      color: #fff;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+    .shairy {
+      margin: 20px auto;
+      padding: 20px;
+      width: 80%;
+      background: rgba(255,255,255,0.8);
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      font-size: 1.3rem;
+      line-height: 1.6;
+    }
+    .cake {
+      margin: 20px auto;
+      width: 180px;
+    }
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 50px;
+      height: 70px;
+      border-radius: 50%;
+      background: red;
+      animation: float 8s ease-in infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-120vh); opacity: 0; }
+    }
+    .confetti {
+      position: fixed;
+      width: 10px; height: 14px;
+      top: -10px;
+      animation: fall 5s linear infinite;
+    }
+    @keyframes fall {
+      0% { transform: translateY(-10vh) rotate(0deg); }
+      100% { transform: translateY(110vh) rotate(720deg); }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎂 Happy Birthday, Shyamu Soni 🎂</h1>
+
+  <img src="https://media.giphy.com/media/26gsspf0C1s3f6WbK/giphy.gif" alt="Cake" class="cake" />
+
+  <div class="shairy">
+    <p><strong>English:</strong><br>
+    "May your day be filled with light and cheer,<br>
+    Happiness stays with you all year.<br>
+    A cake so sweet, balloons so high,<br>
+    Blessings and love will always fly." 🎈</p>
+  </div>
+
+  <div class="shairy">
+    <p><strong>हिंदी:</strong><br>
+    "जीवन में आपके खुशियों की भरमार हो,<br>
+    हर सपना आपका साकार हो।<br>
+    जन्मदिन पर दुआ है यही,<br>
+    हर दिन आपका बेमिसाल हो।" 🎊</p>
+  </div>
+
+  <audio id="music" autoplay loop>
+    <source src="https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav" type="audio/wav">
+  </audio>
+
+  <script>
+    // Confetti generator
+    function createConfetti() {
+      const confetti = document.createElement("div");
+      confetti.classList.add("confetti");
+      confetti.style.left = Math.random() * 100 + "vw";
+      confetti.style.background = `hsl(${Math.random() * 360}, 70%, 60%)`;
+      confetti.style.animationDuration = 3 + Math.random() * 3 + "s";
+      document.body.appendChild(confetti);
+      setTimeout(() => confetti.remove(), 6000);
+    }
+    setInterval(createConfetti, 200);
+
+    // Balloons generator
+    function createBalloon() {
+      const balloon = document.createElement("div");
+      balloon.classList.add("balloon");
+      balloon.style.left = Math.random() * 100 + "vw";
+      balloon.style.background = `hsl(${Math.random()*360},70%,60%)`;
+      balloon.style.animationDuration = 6 + Math.random() * 4 + "s";
+      document.body.appendChild(balloon);
+      setTimeout(() => balloon.remove(), 10000);
+    }
+    setInterval(createBalloon, 800);
+  </script>
+</body>
+</html>
